@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: #d3d3d3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+header h1 {
+  font-size: 1.5rem;
+}
+
+nav a {
+  margin-left: 20px;
+  color: black;
+}
+
+.banner {
+  font-size: 25px;
+  background: #9e9e9e;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  margin-top: 20px;
+}
+
+.knapp {
+  display: inline-block;
+  margin-top: 15px;
+  background: white;
+  color: black;
+  padding: 10px 25px;
+}
+
+.rum {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.kort {
+  background-size: cover;
+  background-position: center;
+  min-height: 200px;
+  display: flex;
+  align-items: flex-end;
+  padding: 15px;
+}
+
+.boka {
+  flex: 1;
+  background: url('img/suite.webp') no-repeat center/cover;
+  padding: 15px;
+}
+
+.boka h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.boka form {
+  background: white;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 15px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid grey;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  font-size: 20px;
+  background: #616161;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background: #424242;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
